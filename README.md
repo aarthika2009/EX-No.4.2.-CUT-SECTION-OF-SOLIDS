@@ -34,7 +34,7 @@ To create the solid model from given drawing and section the solid model
 
 <img width="201" height="280" alt="WhatsApp Image 2026-12-03 at 7 05 54 PM" src="https://github.com/user-attachments/assets/a70e0499-b124-40c7-b9e7-5aeaefd660ef" />
 
- 9.Use revolve option to convert 2D to 3D.
+9.Use revolve option to convert 2D to 3D.
  
 <img width="322" height="430" alt="WhatsApp Image 2026-12-03 at 12 54 48 PM" src="https://github.com/user-attachments/assets/816a1b28-886a-4ea1-a1a5-888f16d0508c" />
 
